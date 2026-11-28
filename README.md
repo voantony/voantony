@@ -6,7 +6,7 @@ I'm open to roles in engineering, AI tooling and technical writing. [Writing sam
 
 ## Currently
 
-I'm building [OpenCourtVision](https://github.com/voantony/OpenCourtVision), a local engine for tennis match video. It's public under MIT and open to contributors. Start with the [good first issues](https://github.com/voantony/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) (#60-#74).
+I'm building [OpenCourtVision](https://github.com/voantony/OpenCourtVision), a local engine for tennis match video. It's public under MIT and open to contributors. Start with the [good first issues](https://github.com/voantony/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) (#60-#74). I also maintain [Library GUI for KOReader](https://github.com/voantony/koreader-library-gui), a Kindle-style library for KOReader.
 
 ## Projects
 
