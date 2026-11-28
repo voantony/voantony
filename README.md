@@ -6,7 +6,7 @@ I'm open to roles in engineering, AI tooling and technical writing. [Writing sam
 
 ## Currently
 
-[OpenCourtVision](https://github.com/voantony/OpenCourtVision) is public under MIT and open to contributors. It is the local engine behind Vamos, a personal project for tennis match video. If you want to help, start with the [good first issues](https://github.com/voantony/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) (#60-#74).
+I'm building [OpenCourtVision](https://github.com/voantony/OpenCourtVision), a local engine for tennis match video. It's public under MIT and open to contributors. Start with the [good first issues](https://github.com/voantony/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) (#60-#74).
 
 ## Projects
 
