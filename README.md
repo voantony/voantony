@@ -11,7 +11,7 @@ Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding
 ## Ventures
 
 - **[OpenCourtVision](https://antonyvo.com/#venture-opencourtvision)** — Multimodal computer-vision and audio engine turning a single fixed-camera court recording into 4K lossless point cuts, broadcast score overlays, 9:16 ball-follow reels, and RFC 8032 Ed25519-signed match telemetry ([public OSS archive](https://github.com/voantony/opencourtvision-oss)).
-- **[Trim-O-Matic Robotics](https://antonyvo.com/#venture-aerotrim)** — Post-harvest agricultural optical and pneumatic robotics for specialty crops (benchtop hardware R&D in stealth).
+- **[Trim-O-Matic Robotics](antonyvo.com/#venture-trim-o-matic)** — Post-harvest agricultural optical and pneumatic robotics for specialty crops (benchtop hardware R&D in stealth).
 
 ---
 
