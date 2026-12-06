@@ -1,30 +1,41 @@
-# Hi, I'm Antony
+# Antony Vo
 
-I design, build and ship my own tools. I've been coding since fifth grade.
+Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding since fifth grade and an early Bitcoin protocol-layer investor and contributor (**Mastercoin / Omni Layer**). I design and ship hardware and software ventures end to end—building daily alongside **Grok Bot / Grok Build**, **Google Gemini**, and **Muse Wonder**.
 
-I'm open to roles in engineering, AI tooling and technical writing. [Writing samples](https://github.com/voantony/writing-samples).
+- Website: **[antonyvo.com](https://antonyvo.com)**
+- X: **[@AntonyVo](https://x.com/AntonyVo)** · Instagram: **[@antonyvo4prez](https://www.instagram.com/antonyvo4prez/)** · LinkedIn: **[Antony Vo](https://www.linkedin.com/in/antony-vo-678756182/)**
+- Direct: **[hello@antonyvo.com](mailto:hello@antonyvo.com)**
 
-## Currently
+---
 
-I'm building [OpenCourtVision](https://github.com/voantony/OpenCourtVision), a local engine for tennis match video. It's public under MIT and open to contributors. Start with the [good first issues](https://github.com/voantony/OpenCourtVision/issues?q=label%3A%22good+first+issue%22) (#60-#74). I also build and maintain [Library GUI for KOReader](https://github.com/voantony/koreader-library-gui), a Kindle-style library for KOReader.
+## Ventures
 
-## Projects
+- **[OpenCourtVision](https://antonyvo.com/#venture-opencourtvision)** — Multimodal computer-vision and audio engine turning a single fixed-camera court recording into 4K lossless point cuts, broadcast score overlays, 9:16 ball-follow reels, and RFC 8032 Ed25519-signed match telemetry ([public OSS archive](https://github.com/voantony/opencourtvision-oss)).
+- **[Trim-O-Matic Robotics](https://antonyvo.com/#venture-aerotrim)** — Post-harvest agricultural optical and pneumatic robotics for specialty crops (benchtop hardware R&D in stealth).
 
-| Project | What it does | Latest release |
+---
+
+## Open-Source Software
+
+| Project | Summary | Release / License |
 | --- | --- | --- |
-| [OpenCourtVision](https://github.com/voantony/OpenCourtVision)<br>[![MIT](https://img.shields.io/github/license/voantony/OpenCourtVision?style=flat-square)](https://github.com/voantony/OpenCourtVision/blob/main/LICENSE) | Local engine for a tennis match you film. It finds the points and cuts highlights. Built for Apple Silicon. The core pipeline also runs on Linux. | No tagged release yet |
-| [Library GUI for KOReader](https://github.com/voantony/koreader-library-gui)<br>[![MIT](https://img.shields.io/github/license/voantony/koreader-library-gui?style=flat-square)](https://github.com/voantony/koreader-library-gui/blob/main/LICENSE) [![v0.8.0](https://img.shields.io/github/v/release/voantony/koreader-library-gui?style=flat-square)](https://github.com/voantony/koreader-library-gui/releases/tag/v0.8.0) | Kindle-style library for KOReader: cover grid, search as you type, filters, Collections, Genres, Authors and Series, plus an optional Reading log home page. | [v0.8.0](https://github.com/voantony/koreader-library-gui/releases/tag/v0.8.0) |
-| [Mount Kindle](https://github.com/voantony/kindle-mtp-mount)<br>[![MIT](https://img.shields.io/github/license/voantony/kindle-mtp-mount?style=flat-square)](https://github.com/voantony/kindle-mtp-mount/blob/main/LICENSE) [![v0.1.1](https://img.shields.io/github/v/release/voantony/kindle-mtp-mount?style=flat-square)](https://github.com/voantony/kindle-mtp-mount/releases/tag/v0.1.1) | Mounts a USB Kindle on macOS as a read-write drive in Finder. Menu-bar app and CLI. | [v0.1.1](https://github.com/voantony/kindle-mtp-mount/releases/tag/v0.1.1) |
-| [RunReady](https://github.com/voantony/runready)<br>[![MIT](https://img.shields.io/github/license/voantony/runready?style=flat-square)](https://github.com/voantony/runready/blob/main/LICENSE) [![v1.0.0](https://img.shields.io/github/v/release/voantony/runready?style=flat-square)](https://github.com/voantony/runready/releases/tag/v1.0.0) | Checks that a public GitHub or GitLab repository still installs by following its own agent docs. | [v1.0.0](https://github.com/voantony/runready/releases/tag/v1.0.0) |
+| **[Library GUI for KOReader](https://github.com/voantony/koreader-library-gui)** | Kindle-style cover grid, search-as-you-type, filters, Collections, Genres, Authors, Series, and optional Reading log home screen. | [`v1.0.5`](https://github.com/voantony/koreader-library-gui/releases/tag/v1.0.5) · Lua · MIT |
+| **[Mount Kindle (`kindle-mtp-mount`)](https://github.com/voantony/kindle-mtp-mount)** | Mounts a USB Kindle (MTP) on macOS as a read-write drive in Finder using macFUSE (FSKit) and `libmtp`, with menu-bar `.dmg` and CLI. | [`v0.1.1`](https://github.com/voantony/kindle-mtp-mount/releases/tag/v0.1.1) · C · MIT |
+| **[RunReady](https://github.com/voantony/runready)** | Clean-room verifier proving a repository still installs from its own agent documentation. | [`v1.0.0`](https://github.com/voantony/runready/releases/tag/v1.0.0) · TypeScript · MIT |
+| **[Rocksmith Song Manager for Mac](https://github.com/voantony/rocksmith-song-manager-mac)** | Native macOS manager to list, enable/disable, organize, and deduplicate custom songs for Rocksmith 2014. | [`v0.3.0`](https://github.com/voantony/rocksmith-song-manager-mac/releases/tag/v0.3.0) · C# · GPL-3.0 |
+| **[Nango Agent Approval Gate](https://github.com/voantony/nango-agent-approval-gate)** | Allow / ask / deny tool-execution permission gate for AI agents calling Nango actions. | JavaScript · MIT |
+| **[Exa AI SDK Patch](https://github.com/voantony/exa-ai-sdk-patch)** | Compatibility patch for `@exalabs/ai-sdk` adding AI SDK 7 + Zod 4 support, `abortSignal` cancellation, and typed errors. | TypeScript · MIT |
+| **[n8n Creative Brief Intake](https://github.com/voantony/n8n-creative-brief-intake)** | Self-hosted `n8n` + local Ollama workflow for structured creative-brief intake with grounding checks and retries. | Python · MIT |
+| **[Fedimint Protocol Docs (`#80`)](https://github.com/fedimint/fedimint.org/pull/80)** | Privacy & BFT guardian quorum specification aligning guardian availability math with `NumPeers::max_evil()`. | Bitcoin · Protocol Spec |
+| **[Mastercoin / Omni Layer (`omnicore`)](https://github.com/voantony/omnicore)** | Early Bitcoin protocol-layer investor and contributor; Omni Core staging tree accompanying RPC, fee-reduction, and `-omnidebug` reference work. | C++ · MIT |
 
-Also:
+---
 
-- [nango-agent-approval-gate](https://github.com/voantony/nango-agent-approval-gate). Allow, ask or deny permissions for AI agents calling Nango actions.
-- [n8n-creative-brief-intake](https://github.com/voantony/n8n-creative-brief-intake). An n8n workflow for AI creative-brief intake, with structured LLM output, grounding checks, retries and an error branch.
-- [exa-ai-sdk-patch](https://github.com/voantony/exa-ai-sdk-patch). A patch for @exalabs/ai-sdk that adds AI SDK 7 and zod 4 support, abort-signal cancellation and typed errors.
+## Selected Technical Writing
 
-## Get in touch
+Source-verified essays, protocol references, and compatibility guides in **[voantony/writing-samples](https://github.com/voantony/writing-samples)**:
 
-- GitHub: [github.com/voantony](https://github.com/voantony)
-- LinkedIn: [Antony Vo](https://www.linkedin.com/in/antony-vo-678756182/)
-- Mirror: [gitlab.com/antonyvo](https://gitlab.com/antonyvo)
+1. **[Writing install docs for AI coding agents](https://github.com/voantony/writing-samples/blob/main/samples/writing-install-docs-for-ai-coding-agents.md)** — Separating autonomous agent steps from OS security prompts and verifying real mount behavior.
+2. **[Omni Core source documentation](https://github.com/voantony/writing-samples/tree/main/samples/omni-core-docs)** — Fee reduction, `-omnidebug` log categories, and `redeemaddress` RPC specification fixes.
+3. **[Compatibility analysis & patch guide for `@exalabs/ai-sdk`](https://github.com/voantony/writing-samples/blob/main/samples/exa-ai-sdk-patch/README.md)** — AI SDK 7 + Zod 4 matrix, `abortSignal` propagation, and test verification.
+4. **[Fedimint privacy & BFT guardian quorum specification (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)** — Blind-signed Chaumian e-cash notes, guardian consensus (`⌊(n − 1) / 3⌋`), and Lightning gateway routing scope.
