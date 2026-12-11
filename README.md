@@ -28,9 +28,7 @@ Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding
 
 ## Selected Technical Writing
 
-Source-verified essays, protocol references, and compatibility guides in **[voantony/writing-samples](https://github.com/voantony/writing-samples)**:
+Source-verified protocol references (more in **[voantony/writing-samples](https://github.com/voantony/writing-samples)**):
 
-1. **[Writing install docs for AI coding agents](https://github.com/voantony/writing-samples/blob/main/samples/writing-install-docs-for-ai-coding-agents.md)** — Separating autonomous agent steps from OS security prompts and verifying real mount behavior.
-2. **[Omni Core source documentation](https://github.com/voantony/writing-samples/tree/main/samples/omni-core-docs)** — Fee reduction, `-omnidebug` log categories, and `redeemaddress` RPC specification fixes.
-3. **[Compatibility analysis & patch guide for `@exalabs/ai-sdk`](https://github.com/voantony/writing-samples/blob/main/samples/exa-ai-sdk-patch/README.md)** — AI SDK 7 + Zod 4 matrix, `abortSignal` propagation, and test verification.
-4. **[Fedimint privacy & BFT guardian quorum specification (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)** — Blind-signed Chaumian e-cash notes, guardian consensus (`⌊(n − 1) / 3⌋`), and Lightning gateway routing scope.
+1. **[Omni Core source documentation](https://github.com/voantony/writing-samples/tree/main/samples/omni-core-docs)** — Fee reduction, `-omnidebug` log categories, and `redeemaddress` RPC specification fixes.
+2. **[Fedimint privacy & BFT guardian quorum specification (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)** — Blind-signed Chaumian e-cash notes, guardian consensus (`⌊(n − 1) / 3⌋`), and Lightning gateway routing scope.
