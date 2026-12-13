@@ -29,7 +29,10 @@ Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding
 
 ## Selected Technical Writing
 
-Source-verified protocol references (more in **[voantony/writing-samples](https://github.com/voantony/writing-samples)**):
+Real pages I wrote for personal and volunteer projects (full portfolio in **[voantony/writing-samples](https://github.com/voantony/writing-samples)**):
 
-1. **[Omni Core source documentation](https://github.com/voantony/writing-samples/tree/main/samples/omni-core-docs)** — Fee reduction, `-omnidebug` log categories, and `redeemaddress` RPC specification fixes.
-2. **[Fedimint privacy & BFT guardian quorum specification (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)** — Blind-signed Chaumian e-cash notes, guardian consensus (`⌊(n − 1) / 3⌋`), and Lightning gateway routing scope.
+1. **[Omni Core documentation](https://github.com/voantony/writing-samples/tree/main/samples/omni-core-docs)** — Volunteer docs written against the Omni Core source (October 2026): a guide to reducing transaction fees, a reference for every `-omnidebug` log category, and a correction to the `redeemaddress` RPC docs.
+2. **[Fedimint privacy and trust page (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)** — Source-checked rewrite of the guardian trust model: a federation needs more than two thirds of guardians to sign, and guardians see each transaction's amount and timing but can't link the notes. Merged 7 December 2026 ([`1d8aa77`](https://github.com/fedimint/fedimint.org/commit/1d8aa77b5b54dad2ad35d8561f6caa93c945d4de)).
+3. **[Mastercoin Core design documents](https://github.com/voantony/writing-samples/tree/main/samples/mastercoin-core)** — From the Mastercoin revival (December 2026), written and revised under my direction as lead maintainer: the bonded-fund peg specification, its adversarial red-team review, and a research brief on BitVM-bridged BTC as bond collateral.
+
+I also maintain the **[Mastercoin Core docs](https://github.com/mastercoin-MSC/mastercoin-core/tree/maintained/doc/mastercoin)** (twenty-three documents, including the revival roadmap, QSB adoption analysis and whitepaper audit) and the user and install docs for **[OpenCourtVision](https://github.com/voantony/opencourtvision-oss)**.
