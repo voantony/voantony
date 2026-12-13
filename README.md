@@ -1,6 +1,6 @@
 # Antony Vo
 
-Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding since fifth grade and an early Bitcoin protocol-layer investor and contributor (**Mastercoin / Omni Layer**). I design and ship hardware and software ventures end to end—building daily alongside **Grok Bot / Grok Build**, **Google Antigravity**, and **Muse**.
+Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding since fifth grade and an early Bitcoin protocol-layer investor and contributor (**Mastercoin / Omni Layer**). I design and ship hardware and software ventures end to end—building daily alongside Grok, Gemini and Muse.
 
 - Website: **[antonyvo.com](https://antonyvo.com)**
 - X: **[@AntonyVo](https://x.com/AntonyVo)** · Instagram: **[@antonyvo4prez](https://www.instagram.com/antonyvo4prez/)** · LinkedIn: **[Antony Vo](https://www.linkedin.com/in/antony-vo-678756182/)**
@@ -11,7 +11,7 @@ Founder & Systems Builder in Fishers, Indiana (**Vo Enterprises, Inc.**). Coding
 ## Ventures
 
 - **[OpenCourtVision](https://antonyvo.com/#venture-opencourtvision)** — Multimodal computer-vision and audio engine turning a single fixed-camera court recording into 4K lossless point cuts, broadcast score overlays, 9:16 ball-follow reels, and RFC 8032 Ed25519-signed match telemetry ([public OSS archive](https://github.com/voantony/opencourtvision-oss)).
-- **[Vo Robotics](https://antonyvo.com/#venture-vo-robotics)** — Stealth-mode post-harvest robotics.
+- **[Vo Robotics](https://antonyvo.com/#venture-vo-robotics)** — Stealth-mode post-harvest robotics. Patent pending (U.S. Provisional Application No. 64/217,527).
 
 ---
 
