@@ -5,7 +5,7 @@
 Based in Fishers, Indiana. Coding since fifth grade and a founding board member of the original Mastercoin Foundation (2013–2016) — Bitcoin's first token and stablecoin protocol layer. Today I design and ship protocol infrastructure, multimodal computer-vision platforms, and patent-pending robotics end to end, operating a daily peer-agent engineering mesh across **Grok**, **Gemini (Antigravity)**, and **Muse** where every push, merge, and deploy passes human review and adversarial QA.
 
 - **Web:** **[antonyvo.com](https://antonyvo.com)** · **X:** **[@AntonyVo](https://x.com/AntonyVo)** · **Instagram:** **[@antonyvo4prez](https://www.instagram.com/antonyvo4prez/)** · **LinkedIn:** **[Antony Vo](https://www.linkedin.com/in/antony-vo-678756182/)** · **Direct:** **[hello@antonyvo.com](mailto:hello@antonyvo.com)**
-- *As featured in _Forbes_ (2013, Mastercoin), _Rolling Stone_ (2024), and _The New York Times_ (2025).*
+- *As featured in* Forbes *(2013, Mastercoin),* Rolling Stone *(2024), and* The New York Times *(2025).*
 
 ---
 
